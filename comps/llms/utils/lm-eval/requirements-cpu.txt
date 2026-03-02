@@ -121,7 +121,7 @@ multiprocess==0.70.16
     # via
     #   datasets
     #   evaluate
-nltk==3.9.1
+nltk==3.9.3
     # via rouge-score
 numexpr==2.11.0
     # via lm-eval

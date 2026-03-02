@@ -254,7 +254,7 @@ packaging==25.0
     #   transformers
 pandas==2.3.2
     # via docarray
-pillow==11.3.0
+pillow==12.1.1
     # via
     #   -r ./requirements.in
     #   docarray

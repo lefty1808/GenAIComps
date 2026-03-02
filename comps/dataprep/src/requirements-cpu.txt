@@ -564,7 +564,7 @@ networkx==3.5
     #   unstructured
 ninja==1.13.0
     # via easyocr
-nltk==3.9.1
+nltk==3.9.3
     # via
     #   llama-index
     #   llama-index-core
@@ -909,7 +909,7 @@ pypandoc==1.15
     # via unstructured
 pyparsing==3.2.3
     # via matplotlib
-pypdf==6.0.0
+pypdf==6.7.4
     # via
     #   llama-index-readers-file
     #   unstructured

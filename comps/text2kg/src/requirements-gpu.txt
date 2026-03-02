@@ -289,7 +289,7 @@ networkx==3.5 ; python_full_version >= '3.11'
     #   llama-index-core
     #   torch
     #   trimesh
-nltk==3.9.1
+nltk==3.9.3
     # via
     #   llama-index
     #   llama-index-core
@@ -419,7 +419,7 @@ pandas==2.3.0
     #   -r ./comps/text2kg/src/requirements.in
     #   docarray
     #   llama-index-readers-file
-pillow==11.2.1
+pillow==12.1.1
     # via
     #   docarray
     #   llama-index-core
@@ -468,7 +468,7 @@ pydub==0.25.1
     # via docarray
 pygments==2.19.1
     # via rich
-pypdf==5.6.0
+pypdf==6.7.4
     # via
     #   llama-index-readers-file
     #   neo4j-graphrag
