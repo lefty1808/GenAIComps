@@ -362,7 +362,7 @@ pandas==2.3.0
     # via docarray
 partial-json-parser==0.2.1.1.post5
     # via vllm
-pillow==11.2.1
+pillow==12.1.1
     # via
     #   docarray
     #   mistral-common
@@ -448,7 +448,7 @@ pyyaml==6.0.2
     #   vllm
 pyzmq==27.0.0
     # via vllm
-ray==2.47.1
+ray==2.54.0
     # via vllm
 referencing==0.36.2
     # via
