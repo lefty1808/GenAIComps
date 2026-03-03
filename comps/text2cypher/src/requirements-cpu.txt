@@ -337,7 +337,7 @@ networkx==3.5 ; python_full_version >= '3.11'
     # via
     #   llama-index-core
     #   trimesh
-nltk==3.9.1
+nltk==3.9.3
     # via
     #   llama-index
     #   llama-index-core
@@ -501,7 +501,7 @@ pydub==0.25.1
     #   docarray
 pygments==2.19.1
     # via rich
-pypdf==5.6.0
+pypdf==6.7.5
     # via
     #   llama-index-readers-file
     #   unstructured-client
