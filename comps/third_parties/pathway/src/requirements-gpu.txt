@@ -473,7 +473,7 @@ networkx==3.5
     #   pathway
     #   torch
     #   unstructured
-nltk==3.9.2
+nltk==3.9.3
     # via
     #   llama-index-core
     #   unstructured
@@ -642,7 +642,7 @@ pi-heif==1.1.1
     # via unstructured
 pikepdf==9.11.0
     # via unstructured
-pillow==11.3.0
+pillow==12.1.1
     # via
     #   bokeh
     #   llama-index-core
@@ -748,7 +748,7 @@ pyparsing==3.2.5
     # via
     #   httplib2
     #   matplotlib
-pypdf==6.1.1
+pypdf==6.7.5
     # via
     #   unstructured
     #   unstructured-client
