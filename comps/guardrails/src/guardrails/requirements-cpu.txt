@@ -215,7 +215,7 @@ mypy-extensions==1.1.0
 networkx==3.5
     # via
     #   trimesh
-nltk==3.9.1
+nltk==3.9.3
     # via llm-guard
 numpy==2.3.2
     # via
