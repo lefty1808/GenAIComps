@@ -47,7 +47,7 @@ attrs==25.4.0
     #   jsonlines
     #   jsonschema
     #   referencing
-authlib==1.6.5
+authlib==1.6.7
     # via fastmcp
 backoff==2.2.1
     # via unstructured
@@ -517,7 +517,7 @@ networkx==3.5
     #   unstructured
 ninja==1.13.0
     # via easyocr
-nltk==3.9.2
+nltk==3.9.3
     # via
     #   llama-index-core
     #   unstructured
@@ -791,7 +791,7 @@ pyparsing==3.2.5
     # via
     #   httplib2
     #   matplotlib
-pypdf==6.1.1
+pypdf==6.7.5
     # via
     #   unstructured
     #   unstructured-client
