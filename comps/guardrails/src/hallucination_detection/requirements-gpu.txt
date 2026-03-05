@@ -492,7 +492,7 @@ pyyaml==6.0.2
     #   vllm
 pyzmq==27.0.0
     # via vllm
-ray==2.47.1
+ray==2.54.0
     # via vllm
 referencing==0.36.2
     # via
@@ -696,7 +696,7 @@ websockets==15.0.1
     # via uvicorn
 xformers==0.0.30 ; platform_machine == 'x86_64' and sys_platform == 'linux'
     # via vllm
-xgrammar==0.1.19 ; platform_machine == 'aarch64' or platform_machine == 'x86_64'
+xgrammar==0.1.32 ; platform_machine == 'aarch64' or platform_machine == 'x86_64'
     # via vllm
 xxhash==3.5.0
     # via trimesh
